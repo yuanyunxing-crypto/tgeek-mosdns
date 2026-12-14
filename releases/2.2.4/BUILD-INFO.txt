@@ -1,0 +1,4 @@
+Version: 2.2.4, GitHub release.
+Source: linked RC3 branch, retaining RC2 functionality and subsequent transaction fixes.
+Checks: shell syntax, archive hashes, 31 local tests, including the RC3 whitelist recovery and guard cases including arbitrary ports, a disabled dnsmasq DNS listener, disjoint binds, port conflicts and local DNS loops.
+Pending: OpenWrt hardware installation, nonstandard-port deployment, LAN client validation and service rollback.
