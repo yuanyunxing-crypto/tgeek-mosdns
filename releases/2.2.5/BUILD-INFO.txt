@@ -1,0 +1,3 @@
+Version: 2.2.5, GitHub release.
+Checks: shell syntax, 38 local tests, LuCI JavaScript syntax, archive SHA256.
+Pending: OpenWrt installation, browser-side save, remote ad feed update and Nikki integration/rollback.
