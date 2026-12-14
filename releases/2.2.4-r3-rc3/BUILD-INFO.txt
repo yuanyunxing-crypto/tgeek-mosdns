@@ -1,0 +1,5 @@
+Version: 2.2.4-r3-rc3, release candidate.
+Source: RC2 package and subsequent custom-local fixes.
+Checks: shell syntax, 21 bundled tests, generated shell exit-status regression,
+archive extraction and manifest verification.
+Pending: clean OpenWrt installation, live LuCI save and rollback, LAN and reboot validation.
